@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Send Mugengana Junior a message or idea"><title>Send a Message — Mugengana Junior</title><style>
+:root{--cream:#f7f8d9;--paper:#fffef0;--ink:#11120f;--muted:#65665d;--lime:#eff7a8;--line:rgba(17,18,15,.16)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+.wrap{width:min(1000px,calc(100% - 36px));margin:auto}header{padding:20px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-weight:800;text-decoration:none;color:var(--ink)}.brand span{color:#777b45}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:.92rem}nav a:hover{text-decoration:underline;text-underline-offset:4px}
+main{padding:70px 0 90px}.kicker{text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:800;color:#72764b}h1{font:400 clamp(2.8rem,7vw,5rem)/1.02 Georgia,serif;letter-spacing:-.05em;margin:15px 0 22px}h2{font:400 2rem Georgia,serif}p{color:#4e5047}.lead{font-size:1.1rem;max-width:650px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:35px}.card{padding:25px;border:1px solid var(--line);background:var(--cream)}.card h2{margin:0 0 10px}.btn{display:inline-flex;background:var(--lime);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:12px 20px;text-decoration:none;font-weight:750;cursor:pointer}.btn:hover{filter:brightness(.97)}.btn.secondary{background:transparent}
+form{margin-top:30px;max-width:720px}.field{margin:18px 0}label{display:block;font-weight:700;margin-bottom:7px}input,textarea,select{font:inherit;width:100%;border:1px solid #b9bbaa;background:white;border-radius:8px;padding:12px 13px;color:var(--ink)}textarea{min-height:150px;resize:vertical}input:focus,textarea:focus,select:focus{outline:2px solid #777b45;outline-offset:2px}.hint{font-size:.88rem;color:var(--muted)}.notice{border-left:4px solid #777b45;padding:12px 16px;background:var(--cream);margin:20px 0}.footer{border-top:1px solid var(--line);padding:20px 0;font-size:.85rem;color:var(--muted)}.footer a{color:inherit}@media(max-width:650px){.grid{grid-template-columns:1fr}main{padding:48px 0 65px}header{align-items:flex-start;flex-direction:column}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="index.html">MJ<span>.</span></a><nav><a href="index.html">Home</a><a href="contact.html">Contact details</a><a href="index.html#projects">Projects</a></nav></header>
+<main><div class="kicker">Ideas, questions & opportunities</div><h1>Send me<br>a message.</h1><p class="lead">Share an idea, feedback, question, or opportunity. The form asks who sent the message and how to reply.</p>
+<div class="notice"><strong>Preview note:</strong> Submitting this form opens your email app with a prepared message. Review it and press Send to deliver it.</div>
+<form id="messageForm">
+<div class="field"><label for="senderName">Your name *</label><input id="senderName" autocomplete="name" required placeholder="Enter your full name"></div>
+<div class="field"><label for="senderEmail">Your email address *</label><input id="senderEmail" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="senderRole">Who are you? (optional)</label><select id="senderRole"><option value="">Choose one if relevant</option><option>Employer or recruiter</option><option>Potential client</option><option>Student or learner</option><option>Professional contact</option><option>Other</option></select></div>
+<div class="field"><label for="subject">Subject *</label><input id="subject" required placeholder="What is your message about?"></div>
+<div class="field"><label for="message">Your message or idea *</label><textarea id="message" required placeholder="Write your idea, feedback, question, or opportunity here..."></textarea></div>
+<button class="btn" type="submit">Prepare email ↗</button><p class="hint">Do not include passwords, financial details, or other sensitive personal information.</p>
+</form></main><footer class="footer">© <span id="year">2026</span> Mugengana Junior · <a href="contact.html">Contact details</a></footer></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('messageForm').addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('senderName').value.trim();
+const email=document.getElementById('senderEmail').value.trim();
+const role=document.getElementById('senderRole').value || 'Not specified';
+const subject=document.getElementById('subject').value.trim();
+const message=document.getElementById('message').value.trim();
+const body=`From: ${name}
+Sender email: ${email}
+Role: ${role}
+
+Message or idea:
+${message}`;
+window.location.href='mailto:juniormugengana@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script></body></html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mugengana Junior's portfolio in digital marketing, business strategy, and information technology.">
+<title>Mugengana Junior — Digital Marketing & IT</title>
+<style>
+:root{--cream:#f7f8d9;--paper:#fffef0;--ink:#11120f;--muted:#65665d;--brown:#4d3826;--line:rgba(17,18,15,.16);--lime:#eff7a8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit} .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:20px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.05rem}.brand span{color:#777b45}.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{text-decoration:none;font-size:.9rem;color:#35362e}.navlinks a:hover{text-decoration:underline;text-underline-offset:5px}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--lime);color:var(--ink);padding:13px 22px;border-radius:999px;font-weight:750;border:1px solid rgba(17,18,15,.08);transition:transform .2s,background .2s}.btn:hover,.nav-cta:hover{transform:translateY(-2px);background:#e5f18b}
+.hero{position:relative;overflow:hidden;background:linear-gradient(110deg,rgba(27,23,17,.91),rgba(40,32,22,.67)),radial-gradient(ellipse at 78% 25%,#a18b68 0%,#4b3a28 38%,#201c16 78%);color:#fffef0;min-height:590px;display:flex;align-items:center}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,transparent 49%,rgba(255,255,255,.025) 50%,transparent 51%);background-size:8px 8px;pointer-events:none}.hero-inner{position:relative;z-index:1;padding:88px 0 94px;max-width:800px}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:.75rem;font-weight:800;color:#e4e9b2}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.055em;font-size:clamp(3.2rem,8vw,6.8rem);line-height:.98;margin:24px 0}.hero h1 em{font-style:italic;color:#eff4c5}.hero p{max-width:610px;font-size:1.12rem;color:#e7e3d6;margin:26px 0 34px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-ghost{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid rgba(255,254,240,.5);border-radius:999px;padding:12px 21px;font-weight:700}.btn-ghost:hover{background:rgba(255,255,255,.1)}.hero-note{margin-top:56px;color:#d0c9b9;font-size:.82rem;letter-spacing:.04em}
+.section{padding:100px 0}.section-cream{background:var(--cream)}.section-head{display:grid;grid-template-columns:1fr 1.05fr;gap:55px;align-items:start;margin-bottom:54px}.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800;color:#72764b}.section h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.055em;font-size:clamp(2.7rem,5vw,4.8rem);line-height:1.02;margin:10px 0}.intro{font-size:1.08rem;max-width:540px;color:#33352d;margin:12px 0 0}.quote{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.35;text-align:center;max-width:900px;margin:65px auto 0}.quote span{color:#777b45}
+.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:.83rem;background:rgba(255,255,255,.45)}
+.projects{background:#10110f;color:#fbfce7}.projects .kicker{color:#dfe8a4}.projects .section-head{margin-bottom:42px}.projects .intro{color:#c9cabb}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project-card{border:1px solid rgba(255,255,255,.18);padding:27px 25px 30px;min-height:310px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.project-card:hover{transform:translateY(-4px);border-color:#e5eea4}.project-no{font-family:Georgia,serif;font-size:2.5rem;color:#dce69a}.project-card h3{font-size:1.25rem;line-height:1.2;margin:23px 0 12px}.project-card p{color:#c9cabb;font-size:.94rem;margin:0 0 20px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.tag{font-size:.73rem;border:1px solid rgba(255,255,255,.22);padding:5px 8px;border-radius:999px;color:#e9edcf}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{padding:25px 0;border-top:1px solid var(--line)}.service .icon{font-size:1.35rem}.service h3{font-size:1.12rem;margin:12px 0 7px}.service p{color:var(--muted);font-size:.94rem;margin:0}.approach{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.approach-box{background:#e9edb9;padding:35px;border-radius:4px}.approach-box h3{font-family:Georgia,serif;font-size:2rem;font-weight:400;margin:0 0 12px}.steps{padding:0;list-style:none;margin:20px 0 0}.steps li{padding:12px 0;border-top:1px solid rgba(17,18,15,.18);display:flex;gap:13px}.steps b{min-width:25px}
+.contact{background:var(--cream)}.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.contact h2{max-width:530px}.contact p{max-width:490px;color:#45463e}.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.contact-links a{overflow-wrap:anywhere}.contact-panel{background:var(--paper);padding:30px;border:1px solid var(--line)}.contact-panel small{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:800}.contact-panel h3{font-family:Georgia,serif;font-size:2rem;font-weight:400;margin:12px 0}.contact-panel p{font-size:.92rem}.footer{background:#10110f;color:#d6d7c9;padding:25px 0;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer a{color:#e9efb6}
+@media(max-width:760px){.wrap{width:min(100% - 32px,1160px)}.navlinks{gap:12px}.navlinks a:not(.nav-cta){display:none}.hero{min-height:560px}.hero-inner{padding:72px 0}.section{padding:70px 0}.section-head,.approach,.contact-inner{grid-template-columns:1fr;gap:22px}.project-grid,.services-grid{grid-template-columns:1fr}.project-card{min-height:250px}.quote{margin-top:45px}.contact-panel{padding:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Main navigation">
+<a class="brand" href="#top" style="text-decoration:none">MJ<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#services">Focus areas</a><a class="nav-cta" href="contact.html">Contact ↗</a></div>
+</nav>
+</header>
+<main>
+<section class="hero" id="top">
+<div class="wrap"><div class="hero-inner">
+<div class="eyebrow">Digital Marketing · Business · Information Technology</div>
+<h1>Hi, I'm<br><em>Mugengana</em> Junior.</h1>
+<p>I’m building practical skills at the intersection of digital marketing, business strategy, and information technology — and turning what I learn into useful, thoughtful work.</p>
+<div class="hero-actions"><a class="btn" href="#projects">Explore my projects ↓</a><a class="btn-ghost" href="#contact">Get in touch ↗</a></div>
+<div class="hero-note">BASED IN RWANDA · OPEN TO LEARNING, COLLABORATION & OPPORTUNITIES</div>
+</div></div>
+</section>
+<section class="section section-cream" id="about">
+<div class="wrap">
+<div class="section-head"><div><div class="kicker">A little about me</div><h2>Curious by nature.<br>Purposeful by design.</h2></div>
+<div><p class="intro">I’m a BYU-Pathway Worldwide student pursuing Applied Business Management, with a focus on developing my digital marketing skills. My learning includes audience research, marketing strategy, customer journeys, social media, website usability, and digital advertising.</p><p class="intro">I’m also growing my interest in IT and networking, with the goal of connecting creative thinking with practical technology skills.</p><div class="pill-row"><span class="pill">Audience research</span><span class="pill">Marketing strategy</span><span class="pill">Customer journeys</span><span class="pill">Website usability</span><span class="pill">IT & networking learning</span></div></div></div>
+<div class="quote">“Good work starts with <span>curiosity</span>, grows through clarity, and earns trust through consistency.”</div>
+</div></section>
+<section class="section projects" id="projects">
+<div class="wrap">
+<div class="section-head"><div><div class="kicker">Selected coursework</div><h2>Projects with<br>a point of view.</h2></div><p class="intro">A selection of learning projects that demonstrate how I approach audiences, strategy, and digital experiences. These are coursework projects, presented honestly as examples of my developing skills.</p></div>
+<div class="project-grid">
+<article class="project-card"><div class="project-no">01</div><h3>Buyer Persona — Nike</h3><p>Explored customer demographics, psychographics, motivations, and buying behavior to build a clearer picture of a target audience.</p><div class="tags"><span class="tag">Audience research</span><span class="tag">Personas</span><span class="tag">Customer insight</span></div></article>
+<article class="project-card"><div class="project-no">02</div><h3>Digital Marketing Strategy</h3><p>Mapped a customer journey across awareness, consideration, and conversion, identifying relevant digital touchpoints.</p><div class="tags"><span class="tag">Strategy</span><span class="tag">Journey mapping</span><span class="tag">Touchpoints</span></div></article>
+<article class="project-card"><div class="project-no">03</div><h3>Website Usability Analysis</h3><p>Reviewed website usability and the customer experience, considering how structure and navigation can help people complete tasks.</p><div class="tags"><span class="tag">UX evaluation</span><span class="tag">Usability</span><span class="tag">Customer experience</span></div></article>
+</div>
+</div></section>
+
+<section class="section" id="education">
+<div class="wrap"><div class="section-head"><div><div class="kicker">Education & learning</div><h2>Building a<br>broader skill set.</h2></div>
+<p class="intro">My learning combines business and digital marketing with developing technical knowledge in networking and cybersecurity. These entries describe my study areas; specific certificates can be added as they are earned.</p></div>
+<div class="services-grid">
+<div class="service"><div class="icon">✦</div><h3>BYU-Pathway Worldwide</h3><p>Applied Business Management study path, with a focus on digital marketing and business skills.</p></div>
+<div class="service"><div class="icon">◎</div><h3>University of Kigali</h3><p>Information Technology (IT) studies.</p></div>
+<div class="service"><div class="icon">⌘</div><h3>Cisco Networking Academy</h3><p>Networking and IT learning, building foundational understanding of network technologies and systems.</p></div>
+<div class="service"><div class="icon">⌁</div><h3>Cybersecurity — Ethical Hacking</h3><p>Developing knowledge of cybersecurity concepts and ethical hacking through authorized, learning-focused practice.</p></div>
+</div></div></section>
+
+<section class="section" id="services">
+<div class="wrap"><div class="section-head"><div><div class="kicker">What I'm developing</div><h2>Where I can<br>add value.</h2></div><p class="intro">My portfolio is growing alongside my studies. These are the areas I’m building capability in and would be excited to contribute to with appropriate guidance and experience.</p></div>
+<div class="services-grid">
+<div class="service"><div class="icon">↗</div><h3>Digital marketing support</h3><p>Audience research, content planning, social media ideas, and campaign organization.</p></div>
+<div class="service"><div class="icon">◎</div><h3>Marketing strategy</h3><p>Helping organize marketing goals, understand customer journeys, and identify relevant channels.</p></div>
+<div class="service"><div class="icon">⌘</div><h3>IT & networking</h3><p>Developing foundational technical knowledge through structured learning and practical exercises.</p></div>
+</div></div>
+</section>
+<section class="section section-cream">
+<div class="wrap approach"><div><div class="kicker">My working approach</div><h2>Clear thinking.<br>Careful execution.</h2><p class="intro">I value work that is useful, understandable, and made with the audience in mind. I’m committed to learning, accepting feedback, and improving each iteration.</p></div>
+<div class="approach-box"><h3>From idea to improvement</h3><p>A simple approach I bring to learning projects:</p><ul class="steps"><li><b>01</b><span><strong>Understand</strong><br>Clarify the audience, need, and objective.</span></li><li><b>02</b><span><strong>Plan</strong><br>Choose a focused approach and useful next steps.</span></li><li><b>03</b><span><strong>Build</strong><br>Create a clear, thoughtful first version.</span></li><li><b>04</b><span><strong>Refine</strong><br>Use feedback to make the work better.</span></li></ul></div></div>
+</section>
+<section class="section contact" id="contact"><div class="wrap contact-inner">
+<div><div class="kicker">Let's connect</div><h2>Have a project or opportunity in mind?</h2><p>I’m open to connecting with people working in digital marketing, business, and IT, and to opportunities where I can contribute, learn, and grow.</p><div class="contact-links"><a class="btn" href="#contact-panel">Contact details soon ↗</a><a class="btn-ghost" style="border-color:#777b45" href="#top">Back to top ↑</a></div></div>
+<div class="contact-panel" id="contact-panel"><small>Currently focused on</small><h3>Learning. Building. Improving.</h3><p>This portfolio is a work in progress. Before publishing, add your real email address and LinkedIn profile, then add more projects, certifications, and practical examples as they are completed.</p><p><strong>Education:</strong> BYU-Pathway Worldwide<br><strong>Additional learning:</strong> Cisco Networking Academy; Cybersecurity (Ethical Hacking)<br><strong>Interests:</strong> Digital Marketing & Information Technology</p></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Mugengana Junior</span><span>Built with intention · <a href="#top">Return to top ↑</a></span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
